@@ -19,7 +19,7 @@ class GUIEditor:
         self.setup_ui()  # Создание интерфейса
     
     def setup_ui(self):  # Создание интерфейса
-        # Верхняя панель инструментов
+        # Создание верхней панели инструментов
         toolbar = ttk.Frame(self.root)
         toolbar.pack(side=tk.TOP, fill=tk.X, padx=10, pady=5)
         
